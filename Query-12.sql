@@ -1,0 +1,3 @@
+SELECT * FROM emp
+WHERE sal IS NOT NULL
+  AND sal > 25000;
