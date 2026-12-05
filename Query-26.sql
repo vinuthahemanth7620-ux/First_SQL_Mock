@@ -1,0 +1,3 @@
+SELECT * FROM emp
+WHERE job IN ('MANAGER', 'ANALYST')
+  AND sal > 35000;
